@@ -1,10 +1,8 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
 #  Philippine flag waving
- VGA Playground link: https://fpga.vga-playground.pages.dev/?repo=https://github.com/alexandercoabad/PILIPINAS_waving
+ VGA Playground link: https://fpga.vga-playground.pages.dev/?repo=https://github.com/alexandercoabad/PILIPINAS_waving_2x1
 
-
-<img width="2596" height="618" alt="image" src="https://github.com/user-attachments/assets/51c885a5-f69c-4d6b-b9e9-ae393bb472eb" />
 
 
 Link to 3D viewer: https://gds-viewer.tinytapeout.com/?model=https://alexandercoabad.github.io/PILIPINAS_waving_2x1/tinytapeout.oas&pdk=gf180mcuD
