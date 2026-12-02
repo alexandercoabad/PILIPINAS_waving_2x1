@@ -10,14 +10,15 @@ https://github.com/user-attachments/assets/380bf0b2-46fd-42cb-9b17-bb54088932b9
 
 https://github.com/user-attachments/assets/53ced418-acb1-45d7-a9ab-bcf0008380f4
 
-Link to 3D viewer: https://gds-viewer.tinytapeout.com/?model=https://alexandercoabad.github.io/PILIPINAS_waving/tinytapeout.oas&pdk=gf180mcuD
+Link to 3D viewer: https://gds-viewer.tinytapeout.com/?model=https://alexandercoabad.github.io/PILIPINAS_waving_2x1/tinytapeout.oas&pdk=gf180mcuD
 
 
 
-<img width="692" height="646" alt="Screenshot 2026-06-26 at 10 36 23 AM" src="https://github.com/user-attachments/assets/a0f13079-3283-4c9d-8bfa-a07b5fb54768" />
+<img width="2596" height="618" alt="image" src="https://github.com/user-attachments/assets/7c3ab913-0f25-4dbd-86d3-bf37dbe9bb44" />
 
 
-Link to VGA Playground: https://vga-playground.com/?repo=https://github.com/alexandercoabad/PILIPINAS_waving
+
+Link to VGA Playground: https://vga-playground.com/?repo=https://github.com/alexandercoabad/PILIPINAS_waving_2x1
 
 
 
