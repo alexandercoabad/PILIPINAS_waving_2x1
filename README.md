@@ -4,11 +4,8 @@
  VGA Playground link: https://fpga.vga-playground.pages.dev/?repo=https://github.com/alexandercoabad/PILIPINAS_waving
 
 
+<img width="2596" height="618" alt="image" src="https://github.com/user-attachments/assets/51c885a5-f69c-4d6b-b9e9-ae393bb472eb" />
 
-https://github.com/user-attachments/assets/380bf0b2-46fd-42cb-9b17-bb54088932b9
-
-
-https://github.com/user-attachments/assets/53ced418-acb1-45d7-a9ab-bcf0008380f4
 
 Link to 3D viewer: https://gds-viewer.tinytapeout.com/?model=https://alexandercoabad.github.io/PILIPINAS_waving_2x1/tinytapeout.oas&pdk=gf180mcuD
 
